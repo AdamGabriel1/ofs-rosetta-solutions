@@ -1,0 +1,9 @@
+// Rosetta Code: Factorial (iterative)
+core main() {
+    forge n: stone = 10;
+    forge acc: stone = 1;
+    cycle (forge i = 2; i <= n; i++) {
+        acc = acc * i;
+    }
+    echo(acc);
+}

@@ -1,0 +1,16 @@
+// Rosetta Code: Sieve of Eratosthenes (primes up to 30)
+core main() {
+    forge limit: stone = 30;
+    cycle (forge n = 2; n <= limit; n++) {
+        forge prime: stone = 1;
+        cycle (forge d = 2; d * d <= n; d++) {
+            if (n % d == 0) {
+                prime = 0;
+                break;
+            }
+        }
+        if (prime == 1) {
+            echo(n);
+        }
+    }
+}

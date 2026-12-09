@@ -1,0 +1,13 @@
+// Rosetta Code: Greatest common divisor (Euclid)
+vein gcd(a: stone, b: stone) -> stone {
+    while (b != 0) {
+        forge r: stone = a % b;
+        a = b;
+        b = r;
+    }
+    return a;
+}
+
+core main() {
+    echo(gcd(1071, 462));
+}

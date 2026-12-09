@@ -1,0 +1,11 @@
+// Rosetta Code: Fibonacci sequence (first 10 terms)
+core main() {
+    forge a: stone = 0;
+    forge b: stone = 1;
+    cycle (forge i = 0; i < 10; i++) {
+        echo(a);
+        forge t: stone = a + b;
+        a = b;
+        b = t;
+    }
+}

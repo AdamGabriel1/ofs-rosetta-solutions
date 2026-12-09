@@ -1,0 +1,4 @@
+// Rosetta Code: Hello world/Text
+core main() {
+    echo("Hello world!");
+}
