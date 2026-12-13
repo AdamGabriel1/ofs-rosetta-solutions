@@ -1,0 +1,17 @@
+// Contar vogais (a, e, i, o, u) numa string
+vein is_vowel(c: stone) -> bool {
+    return c == 97 || c == 101 || c == 105 || c == 111 || c == 117;
+}
+
+core main() {
+    forge s: rune = "programming language";
+    forge total: stone = 0;
+    forge i: stone = 0;
+    while (i < ofs_str_len(s)) {
+        if (is_vowel(ofs_str_char_at(s, i))) {
+            total += 1;
+        }
+        i += 1;
+    }
+    echo(total);
+}

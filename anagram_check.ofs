@@ -1,0 +1,28 @@
+// Anagramas: duas palavras são anagramas se têm as mesmas letras com as mesmas contagens
+vein is_anagram(a: rune, b: rune) -> bool {
+    if (ofs_str_len(a) != ofs_str_len(b)) {
+        return false;
+    }
+    forge counts: Array<stone> = [];
+    cycle (forge k: stone = 0; k < 26; k++) {
+        ofs_array_push(counts, 0);
+    }
+    forge i: stone = 0;
+    while (i < ofs_str_len(a)) {
+        counts[ofs_str_char_at(a, i) - 97] += 1;
+        counts[ofs_str_char_at(b, i) - 97] -= 1;
+        i += 1;
+    }
+    cycle (x in counts) {
+        if (x != 0) {
+            return false;
+        }
+    }
+    return true;
+}
+
+core main() {
+    echo(is_anagram("listen", "silent"));
+    echo(is_anagram("rat", "car"));
+    echo(is_anagram("apple", "papel"));
+}

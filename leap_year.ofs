@@ -1,0 +1,11 @@
+// Solução própria: ano bissexto (divisível por 4, exceto séculos não divisíveis por 400)
+vein bissexto(ano: stone) -> bool {
+    return (ano % 4 == 0 && ano % 100 != 0) || ano % 400 == 0;
+}
+
+core main() {
+    echo(bissexto(1900));
+    echo(bissexto(2000));
+    echo(bissexto(2024));
+    echo(bissexto(2023));
+}

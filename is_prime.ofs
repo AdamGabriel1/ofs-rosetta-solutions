@@ -1,0 +1,22 @@
+// Teste de primalidade por divisão até a raiz quadrada
+vein is_prime(n: stone) -> bool {
+    if (n < 2) {
+        return false;
+    }
+    forge d: stone = 2;
+    while (d * d <= n) {
+        if (n % d == 0) {
+            return false;
+        }
+        d += 1;
+    }
+    return true;
+}
+
+core main() {
+    echo(is_prime(1));
+    echo(is_prime(2));
+    echo(is_prime(91));
+    echo(is_prime(97));
+    echo(is_prime(1000000007));
+}

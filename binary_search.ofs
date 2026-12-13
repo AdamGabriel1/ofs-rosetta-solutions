@@ -1,0 +1,22 @@
+// Solução própria: busca binária em array ordenado; devolve o índice ou -1
+vein busca(v: Array<stone>, alvo: stone) -> stone {
+    forge lo: stone = 0;
+    forge hi: stone = ofs_array_len(v) - 1;
+    while (lo <= hi) {
+        forge meio: stone = (lo + hi) / 2;
+        if (v[meio] == alvo) {
+            return meio;
+        } else if (v[meio] < alvo) {
+            lo = meio + 1;
+        } else {
+            hi = meio - 1;
+        }
+    }
+    return -1;
+}
+
+core main() {
+    forge v: Array<stone> = [2, 5, 8, 12, 16, 23, 38, 56, 72, 91];
+    echo(busca(v, 23));
+    echo(busca(v, 7));
+}

@@ -1,0 +1,18 @@
+// Linha n do triângulo de Pascal (linha 0 = [1]), montada in-place de trás para frente
+core main() {
+    forge n: stone = 5;
+    forge row: Array<stone> = [];
+    cycle (forge k: stone = 0; k <= n; k++) {
+        ofs_array_push(row, 1);
+    }
+    cycle (forge i: stone = 1; i < n; i++) {
+        cycle (forge j: stone = i; j >= 1; j--) {
+            row[j] = row[j] + row[j - 1];
+        }
+    }
+    forge line: rune = "";
+    cycle (x in row) {
+        line = line + ofs_stone_to_obsidian(x) + " ";
+    }
+    echo(line);
+}

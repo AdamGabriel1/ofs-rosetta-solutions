@@ -14,6 +14,18 @@ Soluções de exercícios básicos do [Rosetta Code](https://rosettacode.org) em
 | `primes_up_to.ofs` | Sieve of Eratosthenes (primos até 30) |
 | `gcd.ofs` | Greatest common divisor (Euclides) |
 | `collatz.ofs` | Collatz sequence (passos de 27 até 1) |
+| `reverse_string.ofs` | Inverter uma string (`Rosetta Code`) |
+| `palindrome.ofs` | Verificar palíndromo (`racecar`, `rosetta`) |
+| `bubble_sort.ofs` | Ordenação por bolha (array de 6 inteiros) |
+| `binary_search.ofs` | Busca binária em array ordenado (índice ou -1) |
+| `sum_of_squares.ofs` | Soma dos quadrados de 1 a 10 |
+| `leap_year.ofs` | Ano bissexto (1900, 2000, 2023, 2024) |
+| `count_vowels.ofs` | Contar vogais em uma string (`programming language`) |
+| `max_of_list.ofs` | Maior elemento de uma lista (array de 6 inteiros) |
+| `anagram_check.ofs` | Verificar anagramas (`listen`/`silent`, `rat`/`car`, `apple`/`papel`) |
+| `roman_numerals.ofs` | Inteiro para numeral romano (1994, 2024, 3999) |
+| `pascal_row.ofs` | Linha 5 do triângulo de Pascal |
+| `is_prime.ofs` | Teste de primalidade por divisão até a raiz quadrada |
 
 ## Como rodar
 

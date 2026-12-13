@@ -1,0 +1,8 @@
+// Solução própria: soma dos quadrados de 1 a 10
+core main() {
+    forge soma: stone = 0;
+    cycle (forge i: stone = 1; i <= 10; i++) {
+        soma += i * i;
+    }
+    echo(soma);
+}

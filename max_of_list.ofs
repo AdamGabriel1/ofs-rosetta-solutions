@@ -1,0 +1,11 @@
+// Maior elemento de uma lista
+core main() {
+    forge nums: Array<stone> = [3, 17, 4, 9, 12, 1];
+    forge best: stone = nums[0];
+    cycle (x in nums) {
+        if (x > best) {
+            best = x;
+        }
+    }
+    echo(best);
+}

@@ -1,0 +1,15 @@
+// Solução própria: verifica se uma string é palíndromo
+vein is_palindrome(s: obsidian) -> bool {
+    forge n: stone = ofs_str_len(s);
+    cycle (forge i: stone = 0; i < n / 2; i++) {
+        if (ofs_str_substr(s, i, 1) != ofs_str_substr(s, n - 1 - i, 1)) {
+            return false;
+        }
+    }
+    return true;
+}
+
+core main() {
+    echo(is_palindrome("racecar"));
+    echo(is_palindrome("rosetta"));
+}

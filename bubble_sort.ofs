@@ -1,0 +1,17 @@
+// Solução própria: ordenação por bolha (bubble sort)
+core main() {
+    forge v: Array<stone> = [5, 3, 8, 1, 9, 2];
+    forge n: stone = ofs_array_len(v);
+    cycle (forge i: stone = 0; i < n; i++) {
+        cycle (forge j: stone = 0; j < n - 1 - i; j++) {
+            if (v[j] > v[j + 1]) {
+                forge t: stone = v[j];
+                v[j] = v[j + 1];
+                v[j + 1] = t;
+            }
+        }
+    }
+    cycle (x in v) {
+        echo(x);
+    }
+}

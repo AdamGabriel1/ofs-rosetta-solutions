@@ -1,0 +1,22 @@
+// Número inteiro para numeral romano (subtrativo: 4 = IV, 9 = IX...)
+vein to_roman(n: stone) -> rune {
+    forge vals: Array<stone> = [1000, 900, 500, 400, 100, 90, 50, 40, 10, 9, 5, 4, 1];
+    forge syms: Array<rune> = ["M", "CM", "D", "CD", "C", "XC", "L", "XL", "X", "IX", "V", "IV", "I"];
+    forge result: rune = "";
+    forge i: stone = 0;
+    while (n > 0) {
+        if (n >= vals[i]) {
+            result = result + syms[i];
+            n = n - vals[i];
+        } else {
+            i += 1;
+        }
+    }
+    return result;
+}
+
+core main() {
+    echo(to_roman(1994));
+    echo(to_roman(2024));
+    echo(to_roman(3999));
+}

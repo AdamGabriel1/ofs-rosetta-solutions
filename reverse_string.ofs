@@ -1,0 +1,10 @@
+// Solução própria: inverter uma string caractere a caractere
+core main() {
+    forge s: obsidian = "Rosetta Code";
+    forge n: stone = ofs_str_len(s);
+    forge r: obsidian = "";
+    cycle (forge i: stone = n - 1; i >= 0; i--) {
+        r = r + ofs_str_substr(s, i, 1);
+    }
+    echo(r);
+}
